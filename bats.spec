@@ -4,7 +4,7 @@
 %bcond tests 0
 
 Name:		bats
-Version:	1.13.0
+Version:	1.14.0
 Release:	1
 Source0:	https://github.com/bats-core/bats-core/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary:	Bash Automated Testing System
@@ -42,7 +42,7 @@ If every command in the test case exits with a 0 status code
 In this way, each line is an assertion of truth.
 
 %prep
-%autosetup -n %{oname}-%{version} -p1
+%autosetup -n bats-core-1.14.0 -p1
 
 %install
 ./install.sh %{buildroot}%{_prefix}
